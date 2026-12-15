@@ -63,6 +63,8 @@ After you file, open the report and press **Mark as filed** for that month. The 
 
 ## ✅ Before the first real bill
 
+Give your CA the [CA Review Sheet](ca-review-sheet) to sign off the points below.
+
 1. CA confirms the registration type and, for composition, the category and rate.
 2. Print one test bill on the real printer and check the title.
 3. Check one product's tax group and HSN/SAC.

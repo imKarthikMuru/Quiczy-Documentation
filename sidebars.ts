@@ -148,6 +148,7 @@ const sidebars: SidebarsConfig = {
         'settings/business-settings',
         'settings/tax-rules',
         'settings/gst-setup',
+        'settings/ca-review-sheet',
         'settings/app-preferences',
         'settings/cloud-backup-restore',
         'settings/subscription-plans',
