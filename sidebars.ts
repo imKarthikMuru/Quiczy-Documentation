@@ -136,6 +136,8 @@ const sidebars: SidebarsConfig = {
         'reports/daily-sales',
         'reports/product-category-reports',
         'reports/shift-history-x-z-reports',
+        'reports/gst-reports',
+        'reports/composition-cmp08-gstr4',
       ],
     },
     {
@@ -145,6 +147,7 @@ const sidebars: SidebarsConfig = {
       items: [
         'settings/business-settings',
         'settings/tax-rules',
+        'settings/gst-setup',
         'settings/app-preferences',
         'settings/cloud-backup-restore',
         'settings/subscription-plans',
