@@ -7,7 +7,7 @@ sidebar_position: 3.5
 
 # CA Review Sheet: GST module
 
-For the chartered accountant reviewing Quiczy POS before a pilot. Share this page or print it.
+For the chartered accountant reviewing Quiczy POS before a pilot. Share this page, or give the CA the printable [PDF version](/guides/ca-review-sheet.pdf) (4 pages, sign-off on the last page).
 
 :::caution Working papers, not returns
 Quiczy does not file returns, create challans or talk to the GST portal. Every rate, limit and date below is entered or confirmed by you. Nothing is hard-coded.
