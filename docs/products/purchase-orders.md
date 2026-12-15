@@ -30,3 +30,17 @@ When the physical shipment arrives at the store:
    - The app automatically updates on-hand stock quantities.
    - Updates the weighted-average cost price of the products.
    - Archives the completed purchase order.
+
+---
+
+## 🧾 GST details on a purchase (for input credit)
+
+When you receive goods, also record the supplier's invoice so the purchase can be claimed in the **Purchases & ITC** report:
+
+- **Supplier GSTIN**: 15 characters, checked as you type.
+- **Supplier invoice number** and **invoice date**.
+- **HSN Code** per item.
+- **GSTIN (for input credit)**, an **eligible / not eligible** flag with a reason, and a **reverse charge** flag when the supplier did not charge tax.
+
+The tax type (CGST + SGST or IGST) follows your location's state and the supplier's state. A composition location cannot claim input credit. See [GST Reports](../reports/gst-reports).
+

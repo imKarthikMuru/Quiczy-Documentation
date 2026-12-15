@@ -30,3 +30,9 @@ Navigate to **Settings** → **Taxes & Fees**:
 
 - **Dine-In Service Charge**: Automated percentage surcharge (e.g. 5% or 10%) applied exclusively to Dine-In table orders.
 - **Takeaway Container / Packaging Fee**: Flat or per-item packaging charge applied automatically on takeaway/delivery orders.
+
+---
+
+:::tip GST registration
+For regular, composition and unregistered locations, GSTIN, HSN/SAC and filing reports, see [GST Setup](gst-setup) and [GST Reports](../reports/gst-reports).
+:::
