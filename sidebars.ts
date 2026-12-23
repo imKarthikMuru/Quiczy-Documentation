@@ -114,6 +114,7 @@ const sidebars: SidebarsConfig = {
       items: [
         'printers/printer-setup',
         'printers/receipt-printing',
+        'printers/takeaway-token-printing',
         'printers/kitchen-routing',
         'printers/printer-troubleshooting',
       ],

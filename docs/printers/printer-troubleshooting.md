@@ -2,7 +2,7 @@
 id: printer-troubleshooting
 title: Printer Troubleshooting & Diagnostic Guide
 sidebar_label: Printer Troubleshooting
-sidebar_position: 4
+sidebar_position: 5
 ---
 
 # Printer Troubleshooting & Diagnostic Guide
