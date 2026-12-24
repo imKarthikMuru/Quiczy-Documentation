@@ -28,7 +28,7 @@ graph LR
 
 Every takeaway transaction is automatically assigned a daily sequential **Token Number** (e.g. `Token #01`, `Token #02`, ..., resetting at each Day Open).
 
-- **Customer Receipt**: Features a large, high-visibility Token Number banner at the top of the thermal ticket.
+- **Customer Token Slip**: A separate slip with the token number in large print. Shops that do not use tokens can [turn the slip off](../printers/takeaway-token-printing).
 - **KDS Screen & Kitchen Ticket**: Displays the token number so cooks and expo staff can call out orders or display numbers on customer calling monitors.
 
 ---

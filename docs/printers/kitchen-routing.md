@@ -2,7 +2,7 @@
 id: kitchen-routing
 title: Kitchen Printer Routing & Multi-Station KOTs
 sidebar_label: Kitchen Routing
-sidebar_position: 3
+sidebar_position: 4
 ---
 
 # Kitchen Printer Routing & Multi-Station KOTs
